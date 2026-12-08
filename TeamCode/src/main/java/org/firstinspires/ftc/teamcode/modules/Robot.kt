@@ -30,6 +30,7 @@ class Robot(private val hardwareMap: HardwareMap) {
         val turretServo = factory.createServo("turret")
         val turret = Turret(turretServo)
         val flywheel = Flywheel(flywheelMotor)
+        val gunControl = GunControl(flywheel, turret)
 //        val gunControl = GunControl(flywheel, turret)
     }
 
@@ -62,6 +63,3 @@ class Robot(private val hardwareMap: HardwareMap) {
         }
     }
 }
-robot.transfer.intakeMotor.setPower(-1.0)
-                robot.transfer.flowMotor.setPower(ConfigFlow.power)
-                robot.transfer.door.setPosition(ConfigFlow.openDoor)
