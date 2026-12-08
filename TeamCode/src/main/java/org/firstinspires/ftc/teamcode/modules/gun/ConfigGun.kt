@@ -9,10 +9,10 @@ object ConfigGun {
     @JvmField var maxDistanceClose = 50.0
     @JvmField var minDistanceFar = 100.0
     @JvmField var maxDistanceFar = 133.0
-    @JvmField var xHiveBack = 0.0
-    @JvmField var yHiveBack = 0.0
-    @JvmField var xHiveFront = 0.0
-    @JvmField var yHiveFront = 0.0
+    @JvmField var xHiveBack = -7.0
+    @JvmField var yHiveBack = -12.0
+    @JvmField var xHiveFront = 7.0
+    @JvmField var yHiveFront = -12.0
 
 
 }

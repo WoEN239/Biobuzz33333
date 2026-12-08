@@ -8,11 +8,7 @@ import org.firstinspires.ftc.robotcore.external.navigation.CurrentUnit
 import org.firstinspires.ftc.teamcode.hardware.motor.interfaces.Motor
 
 class MotorImpl(name: String, hardwareMap: HardwareMap) : Motor {
-    private val motor: DcMotorEx 
-
-    init {
-        motor = hardwareMap.get(DcMotorEx::class.java, name)
-    }
+    private val motor: DcMotorEx = hardwareMap.get(DcMotorEx::class.java, name)
 
     override fun setPower(power: Double) {
         motor.power = power
